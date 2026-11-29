@@ -19,4 +19,21 @@ To play manually in the same interface, run:
 
 The coursework also provides a terminal interface (python cmdline.py) and a Pygame interface (python visual-pygame.py, which requires Pygame). I have found Pygame to have the fastest gameplay. Use python3 or py in these commands if that’s how Python is installed on your system.
 
+### Manual Controls:
+In manual play, the key bindings are:
+
+| Key | Action |
+| --- | --- |
+| ↑ or x | rotate clockwise |
+| → | move right |
+| ← | move left |
+|↓ | move down |
+| Space | drop the block |
+| z | rotate anticlockwise |
+| b | switch next piece for bomb |
+| d | discard current piece |
+| Esc | exit game |
+
+To customise the controls, edit them in *key_to_move* in visual-pygame.py, *UserPlayer.key()* in visual.py, or *UserPlayer.chooseaction()* in cmdline.py.
+
 Note: If getting errors when using pygame on a python version later than 3.13, I have found that installing python 3.13 and using the command *py -3.13 visual-pygame.py* fixes this issue.
